@@ -1,7 +1,7 @@
 Les outils qu'on va utiliser pour créer cette application sont:
 1. HTML ET CSS
 
-Lors du développement de notre  application , le langage XML. Ce langage de balisage est utilisé pour gérer l’affichage des contenus  sur l’écran. Il facilite le développement en permettant de séparer l’affichage des algorithmes. Avec XML, on gagne du temps et on simplifie le code de l’application,  ce qui permet d’éviter des erreurs.
+Lors du développement de notre  application , les langages html et css. Ces langages de balisage sont utilisés pour gérer l’affichage des contenus  sur l’écran. Il facilite le développement en permettant de séparer l’affichage des algorithmes. Avec ces langages, on gagne du temps et on simplifie le code de l’application,  ce qui permet d’éviter des erreurs.
 
 2.JAVA
 
