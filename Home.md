@@ -1,2 +1,3 @@
-Welcome to the projet wiki!
-vue que aujourd'hui les scientifiques ont des problèmes pour se communiquer entre eux.c' est pour cela que je vou
+Le travail collaboratif  n'est plus actuellement  fondé sur l'organisation hiérarchisée traditionnelle. C'est pour cela qu'on crée une application web qui collabore de nombreux scientifiques grâce aux technologies de l'information et de la communication.
+L'application permet de maximiser la créativité, l'efficience et la connaissance d'un groupe associé à des projets même si elles sont très dispersées dans l'espace et le temps.Ainsi, dans cette application réservée uniquement aux scientifiques,on  peut publier des article, des démonstrations, des théorèmes intéressants et des documents scientifiques qu'on peut enregistrer de façon sécuriser et partager avec d'autres utilisateurs. 
+ 
